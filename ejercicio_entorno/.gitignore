@@ -1,0 +1,15 @@
+# Archivos del entorno virtual (no subir)
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Cachés y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
